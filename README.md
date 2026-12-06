@@ -291,3 +291,9 @@ Run tests with:
 - Move pricing rates to `application.properties` or a dedicated pricing strategy class
 - Add pagination to a "list all tickets" endpoint for admin reporting
 - Add integration tests using `@SpringBootTest` against the real H2 database, in addition to the current unit tests
+
+
+## How to run locally
+1. Build: mvn clean install
+2. Run: mvn spring-boot:run
+3. Run tests: mvn test
